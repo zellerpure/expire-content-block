@@ -1,0 +1,12 @@
+.ecb-expire-content {
+	position: relative;
+}
+
+.ecb-replacement {
+	padding: 1rem 1.25rem;
+	border-radius: 0.5rem;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	background: rgba(0, 0, 0, 0.03);
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
